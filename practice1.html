@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    <p id="post"></p>
+    <script>
+        const petname = prompt('enter a pet name');
+        const pettype = prompt('enter a pet breed');
+        const petage = prompt('enter a pet age');
+
+        const pet ={
+            name: petname,
+            type: pettype,
+            age: petage
+        };
+
+        document.getElementById('post').innerHTML = "My pet name is " + pet.name + " his pet type is " + pet.type + " and " + pet.age + " year old";
+
+        console.log(pet);
+    </script>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Gadget Inventory</title>
+</head>
+<body>
+    <div id="display"></div>
+    <p><strong>JSON Export:</strong> <span id="json"></span></p>
+
+    <script>
+        // 1. The Blueprint (Class)
+        class Gadget {
+            constructor(name, price) {
+                this.name = name; // Property [cite: 4, 33]
+                this.price = price;
+            }
+        }
+
+        // 2. Create Instances [cite: 29]
+        const item1 = new Gadget("Smartphone", 25000);
+        const item2 = new Gadget("Laptop", 55000);
+
+        // 3. Store in an Array
+        const inventory = [item1, item2];
+
+        // 4. Iterate and Display [cite: 160, 162]
+        const displayDiv = document.getElementById('display');
+        
+        inventory.forEach((item) => {
+            // Accessing properties using Dot Notation [cite: 61]
+            displayDiv.innerHTML += `<p>Item: ${item.name} | Price: ${item.price}</p>`;
+        });
+
+        // 5. Convert the whole array to a string [cite: 194, 205]
+        document.getElementById('json').innerText = JSON.stringify(inventory);
+    </script>
+</body>
+</html>
+</body>
+</html>
